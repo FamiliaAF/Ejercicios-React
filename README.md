@@ -14,7 +14,6 @@ Este proyecto es una colección de ejercicios prácticos para aprender React. In
 - **React 19**: Biblioteca para construir interfaces de usuario.
 - **Vite**: Herramienta de construcción rápida para desarrollo moderno.
 - **Tailwind CSS 4**: Framework de CSS utilitario para estilos.
-- **ESLint**: Linter para mantener la calidad del código.
 
 ## Instalación
 
@@ -35,27 +34,6 @@ Este proyecto es una colección de ejercicios prácticos para aprender React. In
    ```
 
 4. Abre tu navegador en `http://localhost:5173` para ver la aplicación.
-
-## Scripts Disponibles
-
-- `npm run dev`: Inicia el servidor de desarrollo con hot reload.
-- `npm run build`: Construye la aplicación para producción.
-- `npm run lint`: Ejecuta ESLint para verificar el código.
-- `npm run preview`: Previsualiza la build de producción.
-
-## Estructura del Proyecto
-
-```
-src/
-├── App.jsx              # Componente principal
-├── main.jsx             # Punto de entrada
-├── index.css            # Estilos globales
-└── components/
-    ├── LikeButton.jsx   # Botón de likes
-    ├── AvisoFugaz.jsx   # Mensaje fugaz
-    ├── Bombilla.jsx     # Interruptor de bombilla
-    └── useInterruptor.jsx # Hook personalizado
-```
 
 ## Aprendizaje
 
