@@ -1,16 +1,69 @@
-# React + Vite
+# Ejercicios React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es una colección de ejercicios prácticos para aprender React. Incluye componentes básicos que demuestran conceptos fundamentales como el manejo de estado, hooks personalizados, efectos y eventos.
 
-Currently, two official plugins are available:
+## Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **LikeButton**: Un componente de botón de "me gusta" y "no me gusta" que maneja el conteo de likes.
+- **AvisoFugaz**: Un mensaje de bienvenida que aparece temporalmente y se desvanece después de 3 segundos.
+- **Bombilla**: Un interruptor que simula una bombilla encendida/apagada usando un hook personalizado.
+- **useInterruptor**: Un hook personalizado para manejar estados de encendido/apagado.
 
-## React Compiler
+## Tecnologías Utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19**: Biblioteca para construir interfaces de usuario.
+- **Vite**: Herramienta de construcción rápida para desarrollo moderno.
+- **Tailwind CSS 4**: Framework de CSS utilitario para estilos.
+- **ESLint**: Linter para mantener la calidad del código.
 
-## Expanding the ESLint configuration
+## Instalación
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clona el repositorio:
+   ```bash
+   git clone <url-del-repositorio>
+   cd ejercicios-react
+   ```
+
+2. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+
+3. Inicia el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
+
+4. Abre tu navegador en `http://localhost:5173` para ver la aplicación.
+
+## Scripts Disponibles
+
+- `npm run dev`: Inicia el servidor de desarrollo con hot reload.
+- `npm run build`: Construye la aplicación para producción.
+- `npm run lint`: Ejecuta ESLint para verificar el código.
+- `npm run preview`: Previsualiza la build de producción.
+
+## Estructura del Proyecto
+
+```
+src/
+├── App.jsx              # Componente principal
+├── main.jsx             # Punto de entrada
+├── index.css            # Estilos globales
+└── components/
+    ├── LikeButton.jsx   # Botón de likes
+    ├── AvisoFugaz.jsx   # Mensaje fugaz
+    ├── Bombilla.jsx     # Interruptor de bombilla
+    └── useInterruptor.jsx # Hook personalizado
+```
+
+## Aprendizaje
+
+Este proyecto está diseñado para practicar:
+- Uso de hooks como `useState` y `useEffect`.
+- Creación de hooks personalizados.
+- Manejo de eventos y estado en React.
+- Estilos con Tailwind CSS.
+- Configuración de Vite para proyectos React.
+
+¡Experimenta modificando los componentes para profundizar en tu aprendizaje de React!
